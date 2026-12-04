@@ -1,0 +1,259 @@
+{
+  "info": {
+    "description": "Industrial robotic arms scraped from Wikimedia Commons",
+    "detector": "grounding_dino",
+    "year": 2026
+  },
+  "licenses": [],
+  "images": [
+    {
+      "id": 1,
+      "file_name": "032b86665aa8.jpg",
+      "width": 1280,
+      "height": 851
+    },
+    {
+      "id": 2,
+      "file_name": "0336e3a6a9be.jpg",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": 3,
+      "file_name": "03a4f343d0e1.jpg",
+      "width": 1280,
+      "height": 1707
+    },
+    {
+      "id": 4,
+      "file_name": "076bfa64ab2c.jpg",
+      "width": 1280,
+      "height": 1120
+    },
+    {
+      "id": 5,
+      "file_name": "083460c7a54b.jpg",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": 6,
+      "file_name": "096acf817624.jpg",
+      "width": 1280,
+      "height": 1924
+    }
+  ],
+  "annotations": [
+    {
+      "id": 1,
+      "image_id": 1,
+      "category_id": 1,
+      "bbox": [
+        406.96,
+        312.46,
+        526.1,
+        533.02
+      ],
+      "area": 280421.82,
+      "iscrowd": 0,
+      "attributes": {
+        "detector": "grounding_dino",
+        "score": 0.4196
+      }
+    },
+    {
+      "id": 2,
+      "image_id": 1,
+      "category_id": 1,
+      "bbox": [
+        3.58,
+        61.23,
+        593.67,
+        771.66
+      ],
+      "area": 458111.39,
+      "iscrowd": 0,
+      "attributes": {
+        "detector": "grounding_dino",
+        "score": 0.3553
+      }
+    },
+    {
+      "id": 3,
+      "image_id": 2,
+      "category_id": 1,
+      "bbox": [
+        560.92,
+        252.23,
+        590.73,
+        699.4
+      ],
+      "area": 413156.56,
+      "iscrowd": 0,
+      "attributes": {
+        "detector": "grounding_dino",
+        "score": 0.4247
+      }
+    },
+    {
+      "id": 4,
+      "image_id": 2,
+      "category_id": 1,
+      "bbox": [
+        624.88,
+        257.39,
+        518.6,
+        472.57
+      ],
+      "area": 245074.8,
+      "iscrowd": 0,
+      "attributes": {
+        "detector": "grounding_dino",
+        "score": 0.3695
+      }
+    },
+    {
+      "id": 5,
+      "image_id": 3,
+      "category_id": 1,
+      "bbox": [
+        87.67,
+        350.04,
+        659.73,
+        989.36
+      ],
+      "area": 652710.47,
+      "iscrowd": 0,
+      "attributes": {
+        "detector": "grounding_dino",
+        "score": 0.3787
+      }
+    },
+    {
+      "id": 6,
+      "image_id": 3,
+      "category_id": 1,
+      "bbox": [
+        466.94,
+        218.32,
+        803.37,
+        1223.23
+      ],
+      "area": 982706.29,
+      "iscrowd": 0,
+      "attributes": {
+        "detector": "grounding_dino",
+        "score": 0.3785
+      }
+    },
+    {
+      "id": 7,
+      "image_id": 4,
+      "category_id": 1,
+      "bbox": [
+        7.97,
+        7.04,
+        1254.4,
+        1104.77
+      ],
+      "area": 1385823.49,
+      "iscrowd": 0,
+      "attributes": {
+        "detector": "grounding_dino",
+        "score": 0.5376
+      }
+    },
+    {
+      "id": 8,
+      "image_id": 4,
+      "category_id": 1,
+      "bbox": [
+        401.32,
+        303.49,
+        659.22,
+        655.59
+      ],
+      "area": 432178.04,
+      "iscrowd": 0,
+      "attributes": {
+        "detector": "grounding_dino",
+        "score": 0.3711
+      }
+    },
+    {
+      "id": 9,
+      "image_id": 5,
+      "category_id": 1,
+      "bbox": [
+        297.42,
+        46.62,
+        694.71,
+        905.77
+      ],
+      "area": 629247.48,
+      "iscrowd": 0,
+      "attributes": {
+        "detector": "grounding_dino",
+        "score": 0.5051
+      }
+    },
+    {
+      "id": 10,
+      "image_id": 5,
+      "category_id": 1,
+      "bbox": [
+        487.43,
+        47.07,
+        497.0,
+        536.41
+      ],
+      "area": 266595.77,
+      "iscrowd": 0,
+      "attributes": {
+        "detector": "grounding_dino",
+        "score": 0.4216
+      }
+    },
+    {
+      "id": 11,
+      "image_id": 6,
+      "category_id": 1,
+      "bbox": [
+        73.33,
+        11.64,
+        1190.11,
+        1883.56
+      ],
+      "area": 2241643.59,
+      "iscrowd": 0,
+      "attributes": {
+        "detector": "grounding_dino",
+        "score": 0.5538
+      }
+    },
+    {
+      "id": 12,
+      "image_id": 6,
+      "category_id": 1,
+      "bbox": [
+        86.05,
+        7.3,
+        804.1,
+        1482.73
+      ],
+      "area": 1192263.19,
+      "iscrowd": 0,
+      "attributes": {
+        "detector": "grounding_dino",
+        "score": 0.383
+      }
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "robotic_arm",
+      "supercategory": "robot"
+    }
+  ]
+}

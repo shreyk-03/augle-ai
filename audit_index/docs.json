@@ -1,0 +1,1646 @@
+{
+  "embedder": "sentence-transformers:sentence-transformers/all-MiniLM-L6-v2",
+  "docs": [
+    {
+      "doc_id": "dataset_summary",
+      "text": "Dataset summary: 160 images, 337 annotations across 1 categories (robotic_arm). Total annotated area covers 40.37% of all pixels. Detector used: mixed.",
+      "metadata": {
+        "kind": "dataset",
+        "n_images": 160,
+        "n_annotations": 337
+      }
+    },
+    {
+      "doc_id": "image_1",
+      "text": "Image 1 '032b86665aa8.jpg' is 1280x851 with 2 robotic arm annotations. Boxes: [407,312,526,533] (25.74% of image); [4,61,594,772] (42.06% of image) Largest box covers 42.06% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 1,
+        "file_name": "032b86665aa8.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_2",
+      "text": "Image 2 '0336e3a6a9be.jpg' is 1280x960 with 2 robotic arm annotations. Boxes: [561,252,591,699] (33.62% of image); [625,257,519,473] (19.94% of image) Largest box covers 33.62% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 2,
+        "file_name": "0336e3a6a9be.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_3",
+      "text": "Image 3 '03a4f343d0e1.jpg' is 1280x1707 with 2 robotic arm annotations. Boxes: [88,350,660,989] (29.87% of image); [467,218,803,1223] (44.98% of image) Largest box covers 44.98% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 3,
+        "file_name": "03a4f343d0e1.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_4",
+      "text": "Image 4 '076bfa64ab2c.jpg' is 1280x1120 with 2 robotic arm annotations. Boxes: [8,7,1254,1105] (96.67% of image); [401,303,659,656] (30.15% of image) Largest box covers 96.67% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 4,
+        "file_name": "076bfa64ab2c.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_5",
+      "text": "Image 5 '083460c7a54b.jpg' is 1280x960 with 2 robotic arm annotations. Boxes: [297,47,695,906] (51.21% of image); [487,47,497,536] (21.70% of image) Largest box covers 51.21% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 5,
+        "file_name": "083460c7a54b.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_6",
+      "text": "Image 6 '096acf817624.jpg' is 1280x1924 with 2 robotic arm annotations. Boxes: [73,12,1190,1884] (91.02% of image); [86,7,804,1483] (48.41% of image) Largest box covers 91.02% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 6,
+        "file_name": "096acf817624.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_7",
+      "text": "Image 7 '0b94567d39c5.jpg' is 1280x960 with 2 robotic arm annotations. Boxes: [526,220,691,408] (22.94% of image); [81,237,388,325] (10.26% of image) Largest box covers 22.94% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 7,
+        "file_name": "0b94567d39c5.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_8",
+      "text": "Image 8 '0bf19113fa35.jpeg' is 1280x852 with 3 robotic arm annotations. Boxes: [306,0,675,540] (33.42% of image); [0,310,420,277] (10.67% of image); [1035,512,170,287] (4.47% of image) Largest box covers 33.42% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 8,
+        "file_name": "0bf19113fa35.jpeg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_9",
+      "text": "Image 9 '0c295c313d2c.jpg' is 1280x852 with 2 robotic arm annotations. Boxes: [406,0,812,821] (61.13% of image); [45,688,618,115] (6.52% of image) Largest box covers 61.13% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 9,
+        "file_name": "0c295c313d2c.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_10",
+      "text": "Image 10 '0dd6076450e0.jpg' is 1280x885 with 2 robotic arm annotations. Boxes: [0,0,1086,613] (58.77% of image); [580,369,598,318] (16.79% of image) Largest box covers 58.77% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 10,
+        "file_name": "0dd6076450e0.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_11",
+      "text": "Image 11 '0ed3eaffc8c0.jpg' is 448x336 with 3 robotic arm annotations. Boxes: [0,99,176,237] (27.71% of image); [147,142,148,95] (9.34% of image); [310,135,98,97] (6.32% of image) Largest box covers 27.71% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 11,
+        "file_name": "0ed3eaffc8c0.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_12",
+      "text": "Image 12 '1072655f73eb.jpg' is 1280x853 with 1 robotic arm annotations. Boxes: [325,0,955,692] (60.53% of image) Largest box covers 60.53% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 12,
+        "file_name": "1072655f73eb.jpg",
+        "n_boxes": 1
+      }
+    },
+    {
+      "doc_id": "image_13",
+      "text": "Image 13 '1079dc2f9ee7.jpg' is 1280x853 with 3 robotic arm annotations. Boxes: [0,174,407,345] (12.86% of image); [0,0,679,148] (9.20% of image); [487,86,260,286] (6.81% of image) Largest box covers 12.86% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 13,
+        "file_name": "1079dc2f9ee7.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_14",
+      "text": "Image 14 '10c765307473.jpg' is 1280x960 with 2 robotic arm annotations. Boxes: [513,0,767,541] (33.77% of image); [301,730,463,230] (8.67% of image) Largest box covers 33.77% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 14,
+        "file_name": "10c765307473.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_15",
+      "text": "Image 15 '114d21530a0f.jpg' is 1200x1600 with 2 robotic arm annotations. Boxes: [89,348,468,739] (18.01% of image); [545,191,326,319] (5.42% of image) Largest box covers 18.01% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 15,
+        "file_name": "114d21530a0f.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_16",
+      "text": "Image 16 '152d910ded04.png' is 1280x530 with 1 robotic arm annotations. Boxes: [89,0,853,470] (59.10% of image) Largest box covers 59.10% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 16,
+        "file_name": "152d910ded04.png",
+        "n_boxes": 1
+      }
+    },
+    {
+      "doc_id": "image_17",
+      "text": "Image 17 '16602693aaa6.jpg' is 1280x960 with 2 robotic arm annotations. Boxes: [273,410,645,467] (24.51% of image); [271,112,449,250] (9.13% of image) Largest box covers 24.51% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 17,
+        "file_name": "16602693aaa6.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_18",
+      "text": "Image 18 '1bf6b2ae0264.jpg' is 1280x960 with 3 robotic arm annotations. Boxes: [0,369,562,356] (16.28% of image); [527,23,335,358] (9.76% of image); [232,285,399,238] (7.73% of image) Largest box covers 16.28% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 18,
+        "file_name": "1bf6b2ae0264.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_19",
+      "text": "Image 19 '22af404b41b0.jpg' is 1280x854 with 3 robotic arm annotations. Boxes: [0,305,722,497] (32.83% of image); [49,55,736,153] (10.30% of image); [828,346,452,226] (9.34% of image) Largest box covers 32.83% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 19,
+        "file_name": "22af404b41b0.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_20",
+      "text": "Image 20 '22b58caf2362.jpg' is 1280x853 with 3 robotic arm annotations. Boxes: [98,452,805,401] (29.57% of image); [786,0,344,269] (8.48% of image); [643,0,248,284] (6.45% of image) Largest box covers 29.57% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 20,
+        "file_name": "22b58caf2362.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_21",
+      "text": "Image 21 '23766c93abdb.jpg' is 1280x872 with 2 robotic arm annotations. Boxes: [232,0,686,135] (8.30% of image); [1035,0,245,170] (3.73% of image) Largest box covers 8.30% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 21,
+        "file_name": "23766c93abdb.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_22",
+      "text": "Image 22 '25219d3829fa.png' is 1280x953 with 2 robotic arm annotations. Boxes: [0,513,980,440] (35.35% of image); [758,285,472,364] (14.08% of image) Largest box covers 35.35% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 22,
+        "file_name": "25219d3829fa.png",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_23",
+      "text": "Image 23 '26d751f38745.jpg' is 1280x1707 with 3 robotic arm annotations. Boxes: [38,674,1154,820] (43.31% of image); [0,426,308,513] (7.23% of image); [568,435,402,426] (7.84% of image) Largest box covers 43.31% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 23,
+        "file_name": "26d751f38745.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_24",
+      "text": "Image 24 '28173ed25a05.jpg' is 1280x1707 with 2 robotic arm annotations. Boxes: [274,778,411,241] (4.53% of image); [600,154,240,285] (3.13% of image) Largest box covers 4.53% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 24,
+        "file_name": "28173ed25a05.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_25",
+      "text": "Image 25 '2c1f19958be6.jpg' is 500x281 with 1 robotic arm annotations. Boxes: [0,0,500,259] (92.17% of image) Largest box covers 92.17% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 25,
+        "file_name": "2c1f19958be6.jpg",
+        "n_boxes": 1
+      }
+    },
+    {
+      "doc_id": "image_26",
+      "text": "Image 26 '2cf873e15ab8.jpg' is 1280x901 with 2 robotic arm annotations. Boxes: [219,42,638,524] (28.99% of image); [704,604,310,157] (4.22% of image) Largest box covers 28.99% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 26,
+        "file_name": "2cf873e15ab8.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_27",
+      "text": "Image 27 '2e3fc5bea520.png' is 1280x960 with 3 robotic arm annotations. Boxes: [0,0,1280,582] (60.62% of image); [979,814,301,146] (3.58% of image); [843,145,373,171] (5.19% of image) Largest box covers 60.62% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 27,
+        "file_name": "2e3fc5bea520.png",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_28",
+      "text": "Image 28 '2fc01071f63b.jpg' is 1280x853 with 2 robotic arm annotations. Boxes: [680,116,600,458] (25.17% of image); [480,582,541,226] (11.20% of image) Largest box covers 25.17% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 28,
+        "file_name": "2fc01071f63b.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_29",
+      "text": "Image 29 '3250c89c7668.jpg' is 1280x1059 with 2 robotic arm annotations. Boxes: [301,416,979,643] (46.44% of image); [0,0,498,957] (35.16% of image) Largest box covers 46.44% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 29,
+        "file_name": "3250c89c7668.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_30",
+      "text": "Image 30 '340561ba65d4.jpg' is 1280x960 with 3 robotic arm annotations. Boxes: [0,127,579,485] (22.85% of image); [991,161,289,506] (11.90% of image); [157,651,403,309] (10.13% of image) Largest box covers 22.85% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 30,
+        "file_name": "340561ba65d4.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_31",
+      "text": "Image 31 '35d73216071c.jpg' is 1280x1920 with 2 robotic arm annotations. Boxes: [617,751,663,759] (20.48% of image); [0,435,700,1024] (29.17% of image) Largest box covers 29.17% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 31,
+        "file_name": "35d73216071c.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_32",
+      "text": "Image 32 '370d3313d8e9.jpg' is 1280x960 with 3 robotic arm annotations. Boxes: [830,0,450,371] (13.59% of image); [334,0,511,263] (10.94% of image); [660,817,488,143] (5.68% of image) Largest box covers 13.59% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 32,
+        "file_name": "370d3313d8e9.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_33",
+      "text": "Image 33 '374c41ffeb3a.jpg' is 1063x766 with 2 robotic arm annotations. Boxes: [0,66,796,504] (49.27% of image); [238,565,424,201] (10.47% of image) Largest box covers 49.27% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 33,
+        "file_name": "374c41ffeb3a.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_34",
+      "text": "Image 34 '37b6dcb25b0f.jpg' is 1280x1707 with 3 robotic arm annotations. Boxes: [723,511,272,624] (7.77% of image); [57,634,474,236] (5.12% of image); [421,99,264,345] (4.17% of image) Largest box covers 7.77% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 34,
+        "file_name": "37b6dcb25b0f.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_35",
+      "text": "Image 35 '397db8733303.jpg' is 1280x850 with 3 robotic arm annotations. Boxes: [491,276,560,431] (22.18% of image); [0,353,274,345] (8.69% of image); [942,632,208,218] (4.17% of image) Largest box covers 22.18% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 35,
+        "file_name": "397db8733303.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_36",
+      "text": "Image 36 '3c7c84fd4d6e.jpg' is 360x354 with 3 robotic arm annotations. Boxes: [238,98,122,152] (14.55% of image); [0,0,118,133] (12.31% of image); [0,224,165,99] (12.82% of image) Largest box covers 14.55% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 36,
+        "file_name": "3c7c84fd4d6e.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_37",
+      "text": "Image 37 '3c92a6a9e8ae.jpg' is 1280x960 with 3 robotic arm annotations. Boxes: [0,0,877,411] (29.33% of image); [683,372,448,363] (13.23% of image); [0,479,260,265] (5.61% of image) Largest box covers 29.33% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 37,
+        "file_name": "3c92a6a9e8ae.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_38",
+      "text": "Image 38 '3dd25a93c22b.jpg' is 1280x1208 with 1 robotic arm annotations. Boxes: [0,56,558,959] (34.61% of image) Largest box covers 34.61% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 38,
+        "file_name": "3dd25a93c22b.jpg",
+        "n_boxes": 1
+      }
+    },
+    {
+      "doc_id": "image_39",
+      "text": "Image 39 '4164f14797b9.jpg' is 1280x851 with 3 robotic arm annotations. Boxes: [633,190,647,534] (31.72% of image); [0,307,696,414] (26.45% of image); [585,0,279,211] (5.40% of image) Largest box covers 31.72% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 39,
+        "file_name": "4164f14797b9.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_40",
+      "text": "Image 40 '464504e399ab.jpg' is 1280x960 with 2 robotic arm annotations. Boxes: [276,712,290,214] (5.05% of image); [988,607,292,353] (8.39% of image) Largest box covers 8.39% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 40,
+        "file_name": "464504e399ab.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_41",
+      "text": "Image 41 '49c6b6b0d169.jpg' is 1280x1707 with 2 robotic arm annotations. Boxes: [394,558,252,912] (10.52% of image); [141,163,354,315] (5.10% of image) Largest box covers 10.52% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 41,
+        "file_name": "49c6b6b0d169.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_42",
+      "text": "Image 42 '4b4849a008f7.jpg' is 1280x960 with 1 robotic arm annotations. Boxes: [600,440,602,174] (8.52% of image) Largest box covers 8.52% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 42,
+        "file_name": "4b4849a008f7.jpg",
+        "n_boxes": 1
+      }
+    },
+    {
+      "doc_id": "image_43",
+      "text": "Image 43 '4b502ffc50c1.jpg' is 1280x1707 with 2 robotic arm annotations. Boxes: [923,0,357,376] (6.14% of image); [566,0,274,348] (4.36% of image) Largest box covers 6.14% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 43,
+        "file_name": "4b502ffc50c1.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_44",
+      "text": "Image 44 '4ef97b1420f1.jpg' is 1280x853 with 2 robotic arm annotations. Boxes: [80,530,841,323] (24.88% of image); [453,113,276,365] (9.23% of image) Largest box covers 24.88% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 44,
+        "file_name": "4ef97b1420f1.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_45",
+      "text": "Image 45 '4f672955b55b.jpg' is 1280x1707 with 2 robotic arm annotations. Boxes: [744,664,270,654] (8.08% of image); [412,325,287,286] (3.76% of image) Largest box covers 8.08% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 45,
+        "file_name": "4f672955b55b.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_46",
+      "text": "Image 46 '50991281afbf.png' is 1280x1036 with 1 robotic arm annotations. Boxes: [881,843,288,193] (4.19% of image) Largest box covers 4.19% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 46,
+        "file_name": "50991281afbf.png",
+        "n_boxes": 1
+      }
+    },
+    {
+      "doc_id": "image_47",
+      "text": "Image 47 '566a515be339.jpeg' is 1280x960 with 2 robotic arm annotations. Boxes: [0,210,768,750] (46.88% of image); [388,637,172,323] (4.52% of image) Largest box covers 46.88% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 47,
+        "file_name": "566a515be339.jpeg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_48",
+      "text": "Image 48 '56ea7809e33d.jpg' is 1280x720 with 3 robotic arm annotations. Boxes: [609,510,314,210] (7.15% of image); [599,159,328,240] (8.54% of image); [206,579,296,141] (4.53% of image) Largest box covers 8.54% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 48,
+        "file_name": "56ea7809e33d.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_49",
+      "text": "Image 49 '5a3e19886a5d.jpg' is 1280x1707 with 1 robotic arm annotations. Boxes: [0,250,992,1138] (51.67% of image) Largest box covers 51.67% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 49,
+        "file_name": "5a3e19886a5d.jpg",
+        "n_boxes": 1
+      }
+    },
+    {
+      "doc_id": "image_50",
+      "text": "Image 50 '5cfa4575042b.jpg' is 1280x1026 with 3 robotic arm annotations. Boxes: [786,0,494,256] (9.63% of image); [777,562,347,188] (4.97% of image); [234,782,298,244] (5.54% of image) Largest box covers 9.63% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 50,
+        "file_name": "5cfa4575042b.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_51",
+      "text": "Image 51 '6533e345c3d2.jpg' is 1280x1707 with 1 robotic arm annotations. Boxes: [622,530,547,597] (14.95% of image) Largest box covers 14.95% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 51,
+        "file_name": "6533e345c3d2.jpg",
+        "n_boxes": 1
+      }
+    },
+    {
+      "doc_id": "image_52",
+      "text": "Image 52 '682bf9dcb67d.jpg' is 1280x960 with 3 robotic arm annotations. Boxes: [736,203,387,408] (12.85% of image); [80,521,628,242] (12.37% of image); [255,0,455,315] (11.66% of image) Largest box covers 12.85% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 52,
+        "file_name": "682bf9dcb67d.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_53",
+      "text": "Image 53 '68f5c767473e.jpg' is 1280x720 with 1 robotic arm annotations. Boxes: [519,436,495,137] (7.36% of image) Largest box covers 7.36% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 53,
+        "file_name": "68f5c767473e.jpg",
+        "n_boxes": 1
+      }
+    },
+    {
+      "doc_id": "image_54",
+      "text": "Image 54 '6e9b1968df75.jpg' is 1280x1707 with 1 robotic arm annotations. Boxes: [137,658,1143,1049] (54.88% of image) Largest box covers 54.88% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 54,
+        "file_name": "6e9b1968df75.jpg",
+        "n_boxes": 1
+      }
+    },
+    {
+      "doc_id": "image_55",
+      "text": "Image 55 '702e3337a385.jpg' is 1280x720 with 3 robotic arm annotations. Boxes: [371,216,323,244] (8.55% of image); [389,565,392,155] (6.59% of image); [14,253,272,317] (9.36% of image) Largest box covers 9.36% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 55,
+        "file_name": "702e3337a385.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_56",
+      "text": "Image 56 '715e1ebca088.jpg' is 1280x1706 with 2 robotic arm annotations. Boxes: [179,361,671,655] (20.13% of image); [275,0,533,260] (6.35% of image) Largest box covers 20.13% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 56,
+        "file_name": "715e1ebca088.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_57",
+      "text": "Image 57 '71b096463d6d.jpg' is 596x691 with 3 robotic arm annotations. Boxes: [0,274,491,395] (47.09% of image); [140,0,193,383] (17.95% of image); [50,353,147,150] (5.35% of image) Largest box covers 47.09% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 57,
+        "file_name": "71b096463d6d.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_58",
+      "text": "Image 58 '7430c9365320.jpg' is 1280x1707 with 3 robotic arm annotations. Boxes: [0,0,1137,1076] (55.99% of image); [902,804,378,903] (15.62% of image); [403,438,567,886] (22.99% of image) Largest box covers 55.99% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 58,
+        "file_name": "7430c9365320.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_59",
+      "text": "Image 59 '74d93146a29b.jpg' is 1280x970 with 3 robotic arm annotations. Boxes: [318,136,811,455] (29.72% of image); [738,684,406,191] (6.25% of image); [74,606,309,304] (7.57% of image) Largest box covers 29.72% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 59,
+        "file_name": "74d93146a29b.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_60",
+      "text": "Image 60 '75b0cce4cc5d.jpg' is 400x400 with 3 robotic arm annotations. Boxes: [113,78,203,147] (18.65% of image); [0,275,103,93] (5.99% of image); [281,288,101,112] (7.07% of image) Largest box covers 18.65% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 60,
+        "file_name": "75b0cce4cc5d.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_61",
+      "text": "Image 61 '75de7d2e6d6a.jpg' is 1280x852 with 3 robotic arm annotations. Boxes: [431,467,435,385] (15.36% of image); [0,535,269,317] (7.82% of image); [467,0,434,152] (6.05% of image) Largest box covers 15.36% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 61,
+        "file_name": "75de7d2e6d6a.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_62",
+      "text": "Image 62 '7609592dd919.jpg' is 1280x960 with 2 robotic arm annotations. Boxes: [374,210,714,566] (32.89% of image); [710,736,425,224] (7.75% of image) Largest box covers 32.89% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 62,
+        "file_name": "7609592dd919.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_63",
+      "text": "Image 63 '77747c203289.jpg' is 1280x1707 with 2 robotic arm annotations. Boxes: [451,117,354,336] (5.44% of image); [718,797,242,630] (6.98% of image) Largest box covers 6.98% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 63,
+        "file_name": "77747c203289.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_64",
+      "text": "Image 64 '78aa525113b1.jpg' is 1280x1362 with 3 robotic arm annotations. Boxes: [0,0,1180,669] (45.28% of image); [1066,668,214,606] (7.44% of image); [863,0,278,331] (5.28% of image) Largest box covers 45.28% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 64,
+        "file_name": "78aa525113b1.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_65",
+      "text": "Image 65 '79254688e7a5.jpg' is 1280x2276 with 1 robotic arm annotations. Boxes: [210,0,946,2014] (65.40% of image) Largest box covers 65.40% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 65,
+        "file_name": "79254688e7a5.jpg",
+        "n_boxes": 1
+      }
+    },
+    {
+      "doc_id": "image_66",
+      "text": "Image 66 '7a4e66ceb692.jpg' is 1280x960 with 1 robotic arm annotations. Boxes: [0,293,222,224] (4.05% of image) Largest box covers 4.05% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 66,
+        "file_name": "7a4e66ceb692.jpg",
+        "n_boxes": 1
+      }
+    },
+    {
+      "doc_id": "image_67",
+      "text": "Image 67 '7b00f735e378.jpg' is 1280x960 with 2 robotic arm annotations. Boxes: [568,394,712,566] (32.80% of image); [298,376,386,413] (12.97% of image) Largest box covers 32.80% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 67,
+        "file_name": "7b00f735e378.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_68",
+      "text": "Image 68 '83b3800407d5.jpg' is 400x400 with 2 robotic arm annotations. Boxes: [153,76,214,187] (25.01% of image); [210,227,190,173] (20.54% of image) Largest box covers 25.01% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 68,
+        "file_name": "83b3800407d5.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_69",
+      "text": "Image 69 '86354f033dd7.jpg' is 1280x1707 with 2 robotic arm annotations. Boxes: [277,312,558,508] (12.97% of image); [456,904,408,253] (4.72% of image) Largest box covers 12.97% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 69,
+        "file_name": "86354f033dd7.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_70",
+      "text": "Image 70 '86a7d22da192.jpg' is 630x800 with 3 robotic arm annotations. Boxes: [203,345,427,279] (23.64% of image); [226,58,295,267] (15.63% of image); [0,542,186,243] (8.97% of image) Largest box covers 23.64% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 70,
+        "file_name": "86a7d22da192.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_71",
+      "text": "Image 71 '87d034ff9bd0.jpg' is 1280x960 with 3 robotic arm annotations. Boxes: [0,209,562,468] (21.40% of image); [579,77,374,419] (12.75% of image); [966,121,314,281] (7.18% of image) Largest box covers 21.40% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 71,
+        "file_name": "87d034ff9bd0.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_72",
+      "text": "Image 72 '87d37bca98ad.jpg' is 1280x720 with 1 robotic arm annotations. Boxes: [358,0,901,720] (70.39% of image) Largest box covers 70.39% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 72,
+        "file_name": "87d37bca98ad.jpg",
+        "n_boxes": 1
+      }
+    },
+    {
+      "doc_id": "image_73",
+      "text": "Image 73 '8a14f24c0f3d.jpg' is 1280x781 with 3 robotic arm annotations. Boxes: [0,23,236,476] (11.24% of image); [380,702,581,79] (4.59% of image); [723,265,330,153] (5.05% of image) Largest box covers 11.24% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 73,
+        "file_name": "8a14f24c0f3d.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_74",
+      "text": "Image 74 '8b0efa7177f1.jpg' is 1024x681 with 2 robotic arm annotations. Boxes: [561,0,219,149] (4.68% of image); [622,448,137,156] (3.06% of image) Largest box covers 4.68% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 74,
+        "file_name": "8b0efa7177f1.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_75",
+      "text": "Image 75 '8b4aed02ce70.jpg' is 1280x960 with 3 robotic arm annotations. Boxes: [332,327,948,512] (39.50% of image); [0,468,351,391] (11.17% of image); [114,122,296,311] (7.49% of image) Largest box covers 39.50% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 75,
+        "file_name": "8b4aed02ce70.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_76",
+      "text": "Image 76 '8c6ef2b8c99b.jpg' is 1280x960 with 2 robotic arm annotations. Boxes: [695,101,585,543] (25.85% of image); [41,188,331,124] (3.34% of image) Largest box covers 25.85% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 76,
+        "file_name": "8c6ef2b8c99b.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_77",
+      "text": "Image 77 '8c8f323f6b33.jpg' is 250x350 with 1 robotic arm annotations. Boxes: [153,139,81,108] (10.00% of image) Largest box covers 10.00% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 77,
+        "file_name": "8c8f323f6b33.jpg",
+        "n_boxes": 1
+      }
+    },
+    {
+      "doc_id": "image_78",
+      "text": "Image 78 '8cb58e738826.jpg' is 1280x851 with 1 robotic arm annotations. Boxes: [435,62,845,562] (43.60% of image) Largest box covers 43.60% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 78,
+        "file_name": "8cb58e738826.jpg",
+        "n_boxes": 1
+      }
+    },
+    {
+      "doc_id": "image_79",
+      "text": "Image 79 '8ea8a267fa4e.jpg' is 1280x1924 with 2 robotic arm annotations. Boxes: [0,1085,803,634] (20.67% of image); [383,129,407,1085] (17.93% of image) Largest box covers 20.67% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 79,
+        "file_name": "8ea8a267fa4e.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_80",
+      "text": "Image 80 '9015fff25c47.jpg' is 1280x1045 with 1 robotic arm annotations. Boxes: [321,147,777,338] (19.63% of image) Largest box covers 19.63% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 80,
+        "file_name": "9015fff25c47.jpg",
+        "n_boxes": 1
+      }
+    },
+    {
+      "doc_id": "image_81",
+      "text": "Image 81 '9024001406f9.jpg' is 1280x1672 with 2 robotic arm annotations. Boxes: [265,435,739,576] (19.89% of image); [287,1003,498,364] (8.47% of image) Largest box covers 19.89% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 81,
+        "file_name": "9024001406f9.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_82",
+      "text": "Image 82 '91dff34d8b30.jpg' is 1280x1707 with 2 robotic arm annotations. Boxes: [695,612,279,599] (7.65% of image); [374,243,283,294] (3.81% of image) Largest box covers 7.65% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 82,
+        "file_name": "91dff34d8b30.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_83",
+      "text": "Image 83 '9482f16f209d.jpg' is 1280x1707 with 0 robotic arm annotations. No boxes detected. ",
+      "metadata": {
+        "kind": "image",
+        "image_id": 83,
+        "file_name": "9482f16f209d.jpg",
+        "n_boxes": 0
+      }
+    },
+    {
+      "doc_id": "image_84",
+      "text": "Image 84 '94a819138f65.jpg' is 1280x849 with 3 robotic arm annotations. Boxes: [0,46,1112,803] (82.17% of image); [844,187,356,215] (7.04% of image); [136,734,490,115] (5.19% of image) Largest box covers 82.17% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 84,
+        "file_name": "94a819138f65.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_85",
+      "text": "Image 85 '958c991f749c.jpg' is 1280x1924 with 3 robotic arm annotations. Boxes: [481,240,542,1145] (25.20% of image); [546,0,393,550] (8.78% of image); [0,662,226,791] (7.26% of image) Largest box covers 25.20% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 85,
+        "file_name": "958c991f749c.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_86",
+      "text": "Image 86 '988ce1895b2a.jpg' is 1280x882 with 3 robotic arm annotations. Boxes: [226,0,551,606] (29.58% of image); [0,534,306,242] (6.56% of image); [0,0,346,205] (6.28% of image) Largest box covers 29.58% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 86,
+        "file_name": "988ce1895b2a.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_87",
+      "text": "Image 87 '992bb536ed0d.jpg' is 1280x687 with 1 robotic arm annotations. Boxes: [0,0,1280,687] (100.00% of image) Largest box covers 100.00% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 87,
+        "file_name": "992bb536ed0d.jpg",
+        "n_boxes": 1
+      }
+    },
+    {
+      "doc_id": "image_88",
+      "text": "Image 88 '9a70ae17742c.jpg' is 1280x853 with 1 robotic arm annotations. Boxes: [0,259,1280,501] (58.73% of image) Largest box covers 58.73% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 88,
+        "file_name": "9a70ae17742c.jpg",
+        "n_boxes": 1
+      }
+    },
+    {
+      "doc_id": "image_89",
+      "text": "Image 89 '9afe435a1ff8.jpg' is 1280x960 with 3 robotic arm annotations. Boxes: [322,247,619,312] (15.72% of image); [0,151,304,545] (13.48% of image); [631,766,418,194] (6.60% of image) Largest box covers 15.72% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 89,
+        "file_name": "9afe435a1ff8.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_90",
+      "text": "Image 90 '9c3e2d4b7edf.jpg' is 1280x960 with 3 robotic arm annotations. Boxes: [764,319,516,641] (26.92% of image); [0,235,474,725] (27.97% of image); [538,0,537,186] (8.13% of image) Largest box covers 27.97% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 90,
+        "file_name": "9c3e2d4b7edf.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_91",
+      "text": "Image 91 'a1e955f6914a.jpg' is 1280x930 with 3 robotic arm annotations. Boxes: [485,141,401,434] (14.62% of image); [989,81,291,279] (6.82% of image); [883,545,397,199] (6.64% of image) Largest box covers 14.62% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 91,
+        "file_name": "a1e955f6914a.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_92",
+      "text": "Image 92 'a22b1a353047.jpg' is 1280x960 with 2 robotic arm annotations. Boxes: [142,271,783,689] (43.90% of image); [909,0,275,308] (6.89% of image) Largest box covers 43.90% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 92,
+        "file_name": "a22b1a353047.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_93",
+      "text": "Image 93 'a24845a295ed.jpg' is 1280x960 with 2 robotic arm annotations. Boxes: [115,493,447,197] (7.17% of image); [569,73,202,188] (3.09% of image) Largest box covers 7.17% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 93,
+        "file_name": "a24845a295ed.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_94",
+      "text": "Image 94 'a44d1c4f024e.jpg' is 1280x852 with 2 robotic arm annotations. Boxes: [423,212,501,405] (18.61% of image); [714,561,279,208] (5.32% of image) Largest box covers 18.61% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 94,
+        "file_name": "a44d1c4f024e.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_95",
+      "text": "Image 95 'a5466feb7d39.jpg' is 1280x960 with 2 robotic arm annotations. Boxes: [636,174,644,786] (41.19% of image); [0,200,631,760] (39.03% of image) Largest box covers 41.19% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 95,
+        "file_name": "a5466feb7d39.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_96",
+      "text": "Image 96 'a8327eeeac0e.jpg' is 865x593 with 2 robotic arm annotations. Boxes: [36,273,769,283] (42.43% of image); [0,0,865,178] (30.02% of image) Largest box covers 42.43% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 96,
+        "file_name": "a8327eeeac0e.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_97",
+      "text": "Image 97 'aed496bac991.jpg' is 1280x1920 with 2 robotic arm annotations. Boxes: [266,175,1014,922] (38.04% of image); [940,1168,340,359] (4.97% of image) Largest box covers 38.04% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 97,
+        "file_name": "aed496bac991.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_98",
+      "text": "Image 98 'af096e2581e6.jpg' is 1280x720 with 2 robotic arm annotations. Boxes: [0,0,975,533] (56.39% of image); [910,44,370,163] (6.54% of image) Largest box covers 56.39% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 98,
+        "file_name": "af096e2581e6.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_99",
+      "text": "Image 99 'b044dee8ee2c.jpg' is 1200x600 with 2 robotic arm annotations. Boxes: [441,43,571,240] (19.03% of image); [386,248,292,160] (6.49% of image) Largest box covers 19.03% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 99,
+        "file_name": "b044dee8ee2c.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_100",
+      "text": "Image 100 'b15be9fcca47.jpg' is 1280x960 with 3 robotic arm annotations. Boxes: [735,352,545,518] (22.97% of image); [136,113,785,225] (14.37% of image); [0,389,460,465] (17.41% of image) Largest box covers 22.97% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 100,
+        "file_name": "b15be9fcca47.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_101",
+      "text": "Image 101 'b772fb12ecc5.jpg' is 1280x853 with 1 robotic arm annotations. Boxes: [203,278,1077,575] (56.72% of image) Largest box covers 56.72% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 101,
+        "file_name": "b772fb12ecc5.jpg",
+        "n_boxes": 1
+      }
+    },
+    {
+      "doc_id": "image_102",
+      "text": "Image 102 'b80bd1bd708d.jpg' is 1280x960 with 2 robotic arm annotations. Boxes: [631,106,455,219] (8.11% of image); [0,155,142,337] (3.89% of image) Largest box covers 8.11% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 102,
+        "file_name": "b80bd1bd708d.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_103",
+      "text": "Image 103 'bb506ee981d1.jpg' is 1280x1920 with 3 robotic arm annotations. Boxes: [245,473,795,1203] (38.92% of image); [398,0,693,155] (4.37% of image); [778,1205,308,418] (5.24% of image) Largest box covers 38.92% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 103,
+        "file_name": "bb506ee981d1.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_104",
+      "text": "Image 104 'bbb5c1cd1bfb.jpg' is 1280x960 with 3 robotic arm annotations. Boxes: [572,332,626,392] (19.97% of image); [62,434,394,221] (7.09% of image); [552,0,277,334] (7.53% of image) Largest box covers 19.97% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 104,
+        "file_name": "bbb5c1cd1bfb.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_105",
+      "text": "Image 105 'bdc2f46a988c.jpg' is 1280x844 with 3 robotic arm annotations. Boxes: [454,89,337,462] (14.41% of image); [132,113,204,245] (4.63% of image); [201,457,210,178] (3.46% of image) Largest box covers 14.41% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 105,
+        "file_name": "bdc2f46a988c.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_106",
+      "text": "Image 106 'beb6f2e3c895.jpg' is 1280x1707 with 3 robotic arm annotations. Boxes: [297,813,306,402] (5.63% of image); [486,262,314,332] (4.77% of image); [772,934,274,260] (3.26% of image) Largest box covers 5.63% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 106,
+        "file_name": "beb6f2e3c895.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_107",
+      "text": "Image 107 'bf94e0b479c4.jpg' is 1280x853 with 2 robotic arm annotations. Boxes: [206,254,615,345] (19.43% of image); [549,0,418,365] (13.97% of image) Largest box covers 19.43% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 107,
+        "file_name": "bf94e0b479c4.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_108",
+      "text": "Image 108 'c0074187419b.jpg' is 1280x960 with 1 robotic arm annotations. Boxes: [460,0,667,343] (18.62% of image) Largest box covers 18.62% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 108,
+        "file_name": "c0074187419b.jpg",
+        "n_boxes": 1
+      }
+    },
+    {
+      "doc_id": "image_109",
+      "text": "Image 109 'c132be6b5ede.jpg' is 1280x1707 with 3 robotic arm annotations. Boxes: [1003,432,277,794] (10.07% of image); [710,382,304,624] (8.68% of image); [0,372,244,603] (6.73% of image) Largest box covers 10.07% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 109,
+        "file_name": "c132be6b5ede.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_110",
+      "text": "Image 110 'c333991e89bb.jpg' is 1280x960 with 3 robotic arm annotations. Boxes: [444,379,658,581] (31.11% of image); [127,442,295,337] (8.09% of image); [576,0,416,176] (5.96% of image) Largest box covers 31.11% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 110,
+        "file_name": "c333991e89bb.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_111",
+      "text": "Image 111 'c5d7ec78316a.jpg' is 1280x943 with 3 robotic arm annotations. Boxes: [0,509,280,434] (10.07% of image); [69,81,374,350] (10.84% of image); [552,418,284,178] (4.19% of image) Largest box covers 10.84% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 111,
+        "file_name": "c5d7ec78316a.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_112",
+      "text": "Image 112 'c61652eab8f5.jpg' is 1280x1707 with 0 robotic arm annotations. No boxes detected. ",
+      "metadata": {
+        "kind": "image",
+        "image_id": 112,
+        "file_name": "c61652eab8f5.jpg",
+        "n_boxes": 0
+      }
+    },
+    {
+      "doc_id": "image_113",
+      "text": "Image 113 'c75c84ded722.jpg' is 1280x853 with 1 robotic arm annotations. Boxes: [0,0,1280,598] (70.11% of image) Largest box covers 70.11% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 113,
+        "file_name": "c75c84ded722.jpg",
+        "n_boxes": 1
+      }
+    },
+    {
+      "doc_id": "image_114",
+      "text": "Image 114 'c934bcc9b461.jpg' is 1280x1924 with 2 robotic arm annotations. Boxes: [234,259,361,832] (12.20% of image); [294,1290,459,471] (8.78% of image) Largest box covers 12.20% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 114,
+        "file_name": "c934bcc9b461.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_115",
+      "text": "Image 115 'c9c134b68c8c.png' is 1280x738 with 1 robotic arm annotations. Boxes: [0,267,1105,471] (55.10% of image) Largest box covers 55.10% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 115,
+        "file_name": "c9c134b68c8c.png",
+        "n_boxes": 1
+      }
+    },
+    {
+      "doc_id": "image_116",
+      "text": "Image 116 'cd0572bd085a.jpg' is 1280x959 with 3 robotic arm annotations. Boxes: [0,45,599,740] (36.11% of image); [562,158,718,599] (35.04% of image); [838,0,442,146] (5.26% of image) Largest box covers 36.11% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 116,
+        "file_name": "cd0572bd085a.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_117",
+      "text": "Image 117 'ce1914a1ad6f.jpg' is 1280x960 with 1 robotic arm annotations. Boxes: [0,96,1162,750] (70.92% of image) Largest box covers 70.92% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 117,
+        "file_name": "ce1914a1ad6f.jpg",
+        "n_boxes": 1
+      }
+    },
+    {
+      "doc_id": "image_118",
+      "text": "Image 118 'ceb20e504337.jpg' is 1280x960 with 3 robotic arm annotations. Boxes: [693,441,587,418] (19.97% of image); [33,397,291,310] (7.34% of image); [396,506,166,268] (3.62% of image) Largest box covers 19.97% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 118,
+        "file_name": "ceb20e504337.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_119",
+      "text": "Image 119 'cf17d93aa537.jpg' is 1280x834 with 2 robotic arm annotations. Boxes: [155,0,858,753] (60.52% of image); [730,481,183,200] (3.43% of image) Largest box covers 60.52% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 119,
+        "file_name": "cf17d93aa537.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_120",
+      "text": "Image 120 'cfb14b1bdc16.png' is 1280x827 with 3 robotic arm annotations. Boxes: [35,0,1245,827] (97.27% of image); [0,122,508,140] (6.72% of image); [349,271,336,241] (7.65% of image) Largest box covers 97.27% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 120,
+        "file_name": "cfb14b1bdc16.png",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_121",
+      "text": "Image 121 'd0f9fa438d0a.jpg' is 1280x960 with 1 robotic arm annotations. Boxes: [103,0,1177,463] (44.35% of image) Largest box covers 44.35% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 121,
+        "file_name": "d0f9fa438d0a.jpg",
+        "n_boxes": 1
+      }
+    },
+    {
+      "doc_id": "image_122",
+      "text": "Image 122 'd21f987acb6c.jpg' is 1280x960 with 3 robotic arm annotations. Boxes: [0,0,662,660] (35.56% of image); [884,274,396,686] (22.11% of image); [479,366,259,398] (8.39% of image) Largest box covers 35.56% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 122,
+        "file_name": "d21f987acb6c.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_123",
+      "text": "Image 123 'd2e3a589e85d.jpg' is 1280x852 with 0 robotic arm annotations. No boxes detected. ",
+      "metadata": {
+        "kind": "image",
+        "image_id": 123,
+        "file_name": "d2e3a589e85d.jpg",
+        "n_boxes": 0
+      }
+    },
+    {
+      "doc_id": "image_124",
+      "text": "Image 124 'd4366c109218.jpg' is 1280x1663 with 3 robotic arm annotations. Boxes: [450,740,377,403] (7.14% of image); [160,350,351,381] (6.28% of image); [822,403,253,424] (5.04% of image) Largest box covers 7.14% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 124,
+        "file_name": "d4366c109218.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_125",
+      "text": "Image 125 'd56c10b98873.jpg' is 1280x1707 with 1 robotic arm annotations. Boxes: [663,481,284,308] (4.00% of image) Largest box covers 4.00% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 125,
+        "file_name": "d56c10b98873.jpg",
+        "n_boxes": 1
+      }
+    },
+    {
+      "doc_id": "image_126",
+      "text": "Image 126 'd616855e3a20.jpg' is 400x266 with 2 robotic arm annotations. Boxes: [0,195,400,71] (26.69% of image); [330,0,70,77] (5.07% of image) Largest box covers 26.69% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 126,
+        "file_name": "d616855e3a20.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_127",
+      "text": "Image 127 'd85f851bb7b7.jpg' is 1280x960 with 3 robotic arm annotations. Boxes: [614,203,666,370] (20.05% of image); [619,623,568,225] (10.40% of image); [0,23,254,456] (9.43% of image) Largest box covers 20.05% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 127,
+        "file_name": "d85f851bb7b7.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_128",
+      "text": "Image 128 'd898e43556c7.jpg' is 1280x851 with 3 robotic arm annotations. Boxes: [593,333,646,325] (19.27% of image); [117,0,528,421] (20.41% of image); [546,0,471,212] (9.17% of image) Largest box covers 20.41% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 128,
+        "file_name": "d898e43556c7.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_129",
+      "text": "Image 129 'd9168aeb779e.jpg' is 1280x853 with 1 robotic arm annotations. Boxes: [0,0,1280,707] (82.88% of image) Largest box covers 82.88% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 129,
+        "file_name": "d9168aeb779e.jpg",
+        "n_boxes": 1
+      }
+    },
+    {
+      "doc_id": "image_130",
+      "text": "Image 130 'd98196220f70.jpg' is 1280x591 with 2 robotic arm annotations. Boxes: [240,55,187,337] (8.33% of image); [571,274,357,121] (5.71% of image) Largest box covers 8.33% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 130,
+        "file_name": "d98196220f70.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_131",
+      "text": "Image 131 'd9ea6c22511b.jpg' is 1280x960 with 2 robotic arm annotations. Boxes: [149,28,1131,819] (75.38% of image); [0,0,313,147] (3.74% of image) Largest box covers 75.38% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 131,
+        "file_name": "d9ea6c22511b.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_132",
+      "text": "Image 132 'daeda64c1628.jpg' is 1280x1707 with 2 robotic arm annotations. Boxes: [363,1015,560,387] (9.92% of image); [318,225,620,309] (8.77% of image) Largest box covers 9.92% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 132,
+        "file_name": "daeda64c1628.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_133",
+      "text": "Image 133 'db73f3b6af4e.jpg' is 1280x853 with 2 robotic arm annotations. Boxes: [0,0,464,853] (36.25% of image); [772,634,316,219] (6.34% of image) Largest box covers 36.25% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 133,
+        "file_name": "db73f3b6af4e.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_134",
+      "text": "Image 134 'db7571c811ab.jpg' is 1280x1920 with 3 robotic arm annotations. Boxes: [0,149,1280,1207] (62.86% of image); [1129,908,151,515] (3.16% of image); [352,246,236,334] (3.21% of image) Largest box covers 62.86% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 134,
+        "file_name": "db7571c811ab.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_135",
+      "text": "Image 135 'dd0e77ced78e.jpg' is 1280x1707 with 2 robotic arm annotations. Boxes: [0,424,940,773] (33.26% of image); [264,982,350,379] (6.07% of image) Largest box covers 33.26% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 135,
+        "file_name": "dd0e77ced78e.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_136",
+      "text": "Image 136 'dde1e4c1dd5b.jpg' is 1280x720 with 3 robotic arm annotations. Boxes: [0,323,906,377] (37.06% of image); [321,123,630,257] (17.57% of image); [910,189,287,151] (4.70% of image) Largest box covers 37.06% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 136,
+        "file_name": "dde1e4c1dd5b.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_137",
+      "text": "Image 137 'dfd162706c4e.jpg' is 1280x1707 with 2 robotic arm annotations. Boxes: [364,230,697,1307] (41.69% of image); [247,410,257,363] (4.27% of image) Largest box covers 41.69% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 137,
+        "file_name": "dfd162706c4e.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_138",
+      "text": "Image 138 'e0aae628f1c9.jpg' is 1280x1917 with 2 robotic arm annotations. Boxes: [334,93,627,1115] (28.49% of image); [617,1375,516,542] (11.40% of image) Largest box covers 28.49% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 138,
+        "file_name": "e0aae628f1c9.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_139",
+      "text": "Image 139 'e35b771c65b8.jpg' is 1280x2166 with 1 robotic arm annotations. Boxes: [0,146,1280,1204] (55.59% of image) Largest box covers 55.59% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 139,
+        "file_name": "e35b771c65b8.jpg",
+        "n_boxes": 1
+      }
+    },
+    {
+      "doc_id": "image_140",
+      "text": "Image 140 'e3f97c8dbb14.jpg' is 1280x1707 with 2 robotic arm annotations. Boxes: [328,0,704,1097] (35.35% of image); [949,925,331,468] (7.09% of image) Largest box covers 35.35% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 140,
+        "file_name": "e3f97c8dbb14.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_141",
+      "text": "Image 141 'e62684938065.jpg' is 800x540 with 3 robotic arm annotations. Boxes: [101,199,260,297] (17.88% of image); [0,0,424,210] (20.61% of image); [460,328,274,127] (8.06% of image) Largest box covers 20.61% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 141,
+        "file_name": "e62684938065.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_142",
+      "text": "Image 142 'e691cff4bb4f.jpg' is 1280x854 with 2 robotic arm annotations. Boxes: [0,0,889,783] (63.68% of image); [966,521,314,199] (5.72% of image) Largest box covers 63.68% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 142,
+        "file_name": "e691cff4bb4f.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_143",
+      "text": "Image 143 'e8193a1036f9.jpg' is 1280x852 with 2 robotic arm annotations. Boxes: [0,287,718,460] (30.29% of image); [768,300,486,203] (9.05% of image) Largest box covers 30.29% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 143,
+        "file_name": "e8193a1036f9.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_144",
+      "text": "Image 144 'e8cbc78fc8dc.jpg' is 1280x960 with 1 robotic arm annotations. Boxes: [0,35,213,249] (4.32% of image) Largest box covers 4.32% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 144,
+        "file_name": "e8cbc78fc8dc.jpg",
+        "n_boxes": 1
+      }
+    },
+    {
+      "doc_id": "image_145",
+      "text": "Image 145 'eab4ed37e4a2.jpg' is 1280x1707 with 3 robotic arm annotations. Boxes: [252,337,1028,1160] (54.58% of image); [1031,1028,249,242] (2.76% of image); [584,0,491,154] (3.46% of image) Largest box covers 54.58% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 145,
+        "file_name": "eab4ed37e4a2.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_146",
+      "text": "Image 146 'eb7914266bb8.jpg' is 1280x874 with 1 robotic arm annotations. Boxes: [475,49,465,504] (20.95% of image) Largest box covers 20.95% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 146,
+        "file_name": "eb7914266bb8.jpg",
+        "n_boxes": 1
+      }
+    },
+    {
+      "doc_id": "image_147",
+      "text": "Image 147 'ebe5c75bb1c1.jpg' is 1280x853 with 1 robotic arm annotations. Boxes: [544,536,274,144] (3.61% of image) Largest box covers 3.61% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 147,
+        "file_name": "ebe5c75bb1c1.jpg",
+        "n_boxes": 1
+      }
+    },
+    {
+      "doc_id": "image_148",
+      "text": "Image 148 'ed219850644f.jpg' is 1280x1707 with 2 robotic arm annotations. Boxes: [547,210,733,949] (31.84% of image); [168,912,569,353] (9.19% of image) Largest box covers 31.84% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 148,
+        "file_name": "ed219850644f.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_149",
+      "text": "Image 149 'ef45cfa7d19a.jpg' is 1280x1700 with 3 robotic arm annotations. Boxes: [508,572,654,947] (28.46% of image); [0,370,724,751] (24.99% of image); [993,238,287,530] (6.99% of image) Largest box covers 28.46% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 149,
+        "file_name": "ef45cfa7d19a.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_150",
+      "text": "Image 150 'f0d83b41522c.jpg' is 1280x1707 with 1 robotic arm annotations. Boxes: [525,865,422,257] (4.96% of image) Largest box covers 4.96% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 150,
+        "file_name": "f0d83b41522c.jpg",
+        "n_boxes": 1
+      }
+    },
+    {
+      "doc_id": "image_151",
+      "text": "Image 151 'f227c946667f.jpg' is 1280x960 with 2 robotic arm annotations. Boxes: [161,537,811,423] (27.92% of image); [264,202,482,417] (16.36% of image) Largest box covers 27.92% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 151,
+        "file_name": "f227c946667f.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_152",
+      "text": "Image 152 'f878e3febaa8.jpg' is 1280x853 with 3 robotic arm annotations. Boxes: [48,0,909,367] (30.55% of image); [0,487,779,241] (17.19% of image); [742,195,315,323] (9.32% of image) Largest box covers 30.55% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 152,
+        "file_name": "f878e3febaa8.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_153",
+      "text": "Image 153 'f9323b7b8941.jpg' is 1280x852 with 2 robotic arm annotations. Boxes: [413,349,459,215] (9.05% of image); [701,610,400,96] (3.52% of image) Largest box covers 9.05% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 153,
+        "file_name": "f9323b7b8941.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_154",
+      "text": "Image 154 'f96ed044f330.jpg' is 1280x960 with 1 robotic arm annotations. Boxes: [0,447,391,393] (12.51% of image) Largest box covers 12.51% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 154,
+        "file_name": "f96ed044f330.jpg",
+        "n_boxes": 1
+      }
+    },
+    {
+      "doc_id": "image_155",
+      "text": "Image 155 'f9ab38e0b159.jpg' is 1280x1707 with 1 robotic arm annotations. Boxes: [457,1229,236,288] (3.11% of image) Largest box covers 3.11% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 155,
+        "file_name": "f9ab38e0b159.jpg",
+        "n_boxes": 1
+      }
+    },
+    {
+      "doc_id": "image_156",
+      "text": "Image 156 'fab1c14d758e.jpg' is 1280x960 with 2 robotic arm annotations. Boxes: [0,211,950,421] (32.55% of image); [0,625,182,315] (4.67% of image) Largest box covers 32.55% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 156,
+        "file_name": "fab1c14d758e.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_157",
+      "text": "Image 157 'fc5563af8974.jpg' is 1280x960 with 2 robotic arm annotations. Boxes: [0,0,1171,474] (45.17% of image); [596,326,402,378] (12.37% of image) Largest box covers 45.17% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 157,
+        "file_name": "fc5563af8974.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "image_158",
+      "text": "Image 158 'fd05e7db00a3.jpg' is 1280x960 with 1 robotic arm annotations. Boxes: [446,0,322,367] (9.62% of image) Largest box covers 9.62% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 158,
+        "file_name": "fd05e7db00a3.jpg",
+        "n_boxes": 1
+      }
+    },
+    {
+      "doc_id": "image_159",
+      "text": "Image 159 'fd947c4ee447.jpg' is 1280x853 with 3 robotic arm annotations. Boxes: [0,132,494,422] (19.09% of image); [512,320,474,234] (10.16% of image); [757,0,308,208] (5.87% of image) Largest box covers 19.09% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 159,
+        "file_name": "fd947c4ee447.jpg",
+        "n_boxes": 3
+      }
+    },
+    {
+      "doc_id": "image_160",
+      "text": "Image 160 'ffa8169f59d2.jpg' is 1280x1328 with 2 robotic arm annotations. Boxes: [846,509,434,587] (14.99% of image); [430,500,338,272] (5.41% of image) Largest box covers 14.99% of the image.",
+      "metadata": {
+        "kind": "image",
+        "image_id": 160,
+        "file_name": "ffa8169f59d2.jpg",
+        "n_boxes": 2
+      }
+    },
+    {
+      "doc_id": "log_epoch_1",
+      "text": "Training epoch 1 on cpu with 320 images: learning rate 0.02, train loss 1.6917, validation loss 1.3507, objectness loss 0.0409, box GIoU loss 0.6549.",
+      "metadata": {
+        "kind": "training_log",
+        "epoch": 1
+      }
+    },
+    {
+      "doc_id": "log_epoch_2",
+      "text": "Training epoch 2 on cpu with 320 images: learning rate 0.02, train loss 1.526, validation loss 1.7489, objectness loss 0.0265, box GIoU loss 0.8612.",
+      "metadata": {
+        "kind": "training_log",
+        "epoch": 2
+      }
+    },
+    {
+      "doc_id": "log_epoch_3",
+      "text": "Training epoch 3 on cpu with 320 images: learning rate 0.018661, train loss 1.4909, validation loss 1.4134, objectness loss 0.0115, box GIoU loss 0.7009.",
+      "metadata": {
+        "kind": "training_log",
+        "epoch": 3
+      }
+    },
+    {
+      "doc_id": "log_epoch_4",
+      "text": "Training epoch 4 on cpu with 320 images: learning rate 0.015003, train loss 1.4561, validation loss 1.3904, objectness loss 0.0366, box GIoU loss 0.6769.",
+      "metadata": {
+        "kind": "training_log",
+        "epoch": 4
+      }
+    }
+  ]
+}

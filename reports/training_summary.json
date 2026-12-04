@@ -1,0 +1,53 @@
+{
+  "device": "cpu",
+  "params": 866533,
+  "epochs_run": 4,
+  "best_val_total": 1.3507,
+  "history": [
+    {
+      "epoch": 1,
+      "lr": 0.02,
+      "train_total": 1.6917,
+      "train_obj": 0.2748,
+      "train_box": 0.7085,
+      "val_total": 1.3507,
+      "val_obj": 0.0409,
+      "val_box": 0.6549,
+      "seconds": 59.28
+    },
+    {
+      "epoch": 2,
+      "lr": 0.02,
+      "train_total": 1.526,
+      "train_obj": 0.1181,
+      "train_box": 0.7039,
+      "val_total": 1.7489,
+      "val_obj": 0.0265,
+      "val_box": 0.8612,
+      "seconds": 45.35
+    },
+    {
+      "epoch": 3,
+      "lr": 0.018661,
+      "train_total": 1.4909,
+      "train_obj": 0.1468,
+      "train_box": 0.672,
+      "val_total": 1.4134,
+      "val_obj": 0.0115,
+      "val_box": 0.7009,
+      "seconds": 47.81
+    },
+    {
+      "epoch": 4,
+      "lr": 0.015003,
+      "train_total": 1.4561,
+      "train_obj": 0.1242,
+      "train_box": 0.6659,
+      "val_total": 1.3904,
+      "val_obj": 0.0366,
+      "val_box": 0.6769,
+      "seconds": 48.91
+    }
+  ],
+  "checkpoint": "C:\\Users\\Shreyash\\Documents\\Qoder\\2026-12-04\\a5dfb366\\runs\\best_model.pt"
+}

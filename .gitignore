@@ -1,0 +1,37 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets and local configuration
+.env
+.env.*
+*.key
+*.pem
+secrets.json
+.streamlit/secrets.toml
+
+# Logs and temporary files
+*.log
+*.tmp
+tmp/
+temp/
+reports/_smoke/
+
+# Derived / regenerable data (run collect_and_annotate.py augment to recreate)
+data/augmented/
+data/_smoke*/
+data/annotations/_smoke*.json
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
